@@ -187,11 +187,18 @@ button:hover {
 /*Banner*/
 .parallax-banner {
     height: 50vh;
-    background-image: url("../imgs/banner.png");
     background-position: center;
     background-size: cover;
     background-attachment: fixed;
     overflow: hidden;
+}
+
+#index-banner {
+    background-image: url("../imgs/banner.png");
+}
+
+#who-we-are-banner {
+    background-image: url('../imgs/trash_banner.jpg');
 }
 
 /*Captions*/
